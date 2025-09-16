@@ -1,3 +1,5 @@
+# tamagotchi.github.io
+Frontend Repo for ECE444, Tamagotchi Productivity Game Project
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
